@@ -2,11 +2,11 @@
 
 Este es mi primer repositorio en GitHub.
 
-## Descripcion
+## Descripción
 
 Un proyecto de ejemplo para aprender el flujo de trabajo con Git y GitHub.
 
-## Como usar
+## Cómo usar
 
 1. Clonar el repositorio
 2. Explorar los archivos
